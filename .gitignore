@@ -1,0 +1,8 @@
+.build/
+*.xcuserdata
+*.xcworkspace
+xcuserdata/
+DerivedData/
+.swiftpm/
+*.pyc
+.Package.resolved
